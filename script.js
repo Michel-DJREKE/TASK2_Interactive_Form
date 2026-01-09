@@ -61,4 +61,3 @@ form.addEventListener("submit", (e) => {
         form.reset();
     }
 });
-git add .
