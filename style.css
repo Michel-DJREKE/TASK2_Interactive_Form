@@ -1,0 +1,161 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+}
+
+body {
+    font-family: 'poppins', sans-serif;
+    background: #f8fafc;
+    color: #1f2937;
+    min-height: 100vh;
+}
+
+
+.auth-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+.auth-visual {
+    flex: 1;
+    background: url("https://images.unsplash.com/photo-1526378722484-bd91ca387e72") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 3rem;
+    color: white;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(30,58,138,0.9),
+        rgba(37,99,235,0.75)
+    );
+}
+
+.visual-content {
+    position: relative;
+    max-width: 420px;
+}
+
+.visual-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.visual-content p {
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.visual-points {
+    list-style: none;
+}
+
+.visual-points li {
+    margin-bottom: 0.6rem;
+    font-weight: 500;
+}
+
+
+.auth-form {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    padding: 2.5rem;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #1e3a8a;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #64748b;
+}
+
+
+.form-group {
+    margin-bottom: 1.4rem;
+}
+
+label {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    margin-top: 0.4rem;
+    border-radius: 10px;
+    border: 1.5px solid #cbd5e1;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+}
+
+.error {
+    font-size: 0.8rem;
+    color: #dc2626;
+}
+
+
+.btn-submit {
+    width: 100%;
+    padding: 0.9rem;
+    background: #2563eb;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background: #1e40af;
+}
+
+
+.success-message {
+    display: none;
+    text-align: center;
+    margin-top: 1rem;
+    color: #16a34a;
+}
+
+
+@media (max-width: 900px) {
+    .auth-layout {
+        flex-direction: column;
+    }
+
+    .auth-visual {
+        min-height: 45vh;
+    }
+}

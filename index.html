@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaTech | Inscription</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="auth-layout">
+
+   
+    <section class="auth-visual">
+        <div class="overlay"></div>
+        <div class="visual-content">
+            <h1>Construisons l’avenir digital</h1>
+            <p>
+                Rejoignez une plateforme moderne pensée pour l’innovation,
+                la performance et l’expérience utilisateur.
+            </p>
+
+            <ul class="visual-points">
+                <li>✔ Technologie moderne</li>
+                <li>✔ Sécurité & fiabilité</li>
+                <li>✔ Expérience utilisateur premium</li>
+            </ul>
+        </div>
+    </section>
+
+    
+    <section class="auth-form">
+        <div class="form-container">
+            <h2>Créer un compte</h2>
+            <p class="subtitle">
+                Commencez votre aventure avec NovaTech
+            </p>
+
+            <form id="signupForm" novalidate>
+
+                <div class="form-group">
+                    <label>Nom complet</label>
+                    <input type="text" id="name" placeholder="Ex : Jean Dupont">
+                    <small class="error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email" placeholder="email@exemple.com">
+                    <small class="error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Téléphone</label>
+                    <input type="tel" id="phone" placeholder="+228 90 00 00 00">
+                    <small class="error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Mot de passe</label>
+                    <input type="password" id="password" placeholder="•••••••••••">
+                    <small class="error"></small>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    S’inscrire
+                </button>
+
+                <p class="success-message" id="successMessage">
+                     Inscription réussie !
+                </p>
+
+            </form>
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
